@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-brand-bg: #FCF9F1;
+  --color-brand-card: #FFFFFF;
+  --color-brand-text: #1A1A1E;
+  --color-brand-muted: #6B6B70;
+  --color-brand-accent: #F59E0B;
+  --color-brand-purple: #EF4444;
+  --color-brand-border: rgba(0, 0, 0, 0.05);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-text font-sans scroll-smooth antialiased;
+  }
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-linear-to-r from-[#F59E0B] via-[#EF4444] to-[#F59E0B];
+}
+
+.glass {
+  @apply bg-white/40 backdrop-blur-md border border-brand-border;
+}
+
+.card-shadow {
+  @apply shadow-xl shadow-orange-900/5;
+}
+
+.case-study-content h2 {
+  @apply text-xl font-bold mt-8 mb-4 text-brand-text uppercase tracking-widest text-[#F59E0B];
+}
+
+.case-study-content p {
+  @apply text-brand-muted leading-relaxed mb-4 text-sm md:text-base;
+}
+
+.case-study-content ul {
+  @apply list-disc ml-5 mb-4 text-brand-muted text-sm md:text-base;
+}
